@@ -1,10 +1,21 @@
 <a name="unreleased"></a>
 ## [Unreleased]
 
+### Routine
+
+- Update current development version
+
+
+<a name="v0.4.0"></a>
+## [v0.4.0] - 2026-11-30
 ### Features
 
 - Copy allowlisted namespace and workload labels into tags
 - Tag every runtime test with its report kind
+
+### Bug Fixes
+
+- Retry signature and Rekor lookups in the release workflow
 
 ### Routine
 
@@ -104,6 +115,7 @@
 - Shorten the README and add a security model
 
 
-[Unreleased]: https://github.com/KubeRocketCI/krci-security-operator/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/KubeRocketCI/krci-security-operator/compare/v0.4.0...HEAD
+[v0.4.0]: https://github.com/KubeRocketCI/krci-security-operator/compare/v0.3.0...v0.4.0
 [v0.3.0]: https://github.com/KubeRocketCI/krci-security-operator/compare/v0.2.0...v0.3.0
 [v0.2.0]: https://github.com/KubeRocketCI/krci-security-operator/compare/v0.1.0...v0.2.0
